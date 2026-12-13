@@ -20,8 +20,8 @@ Focus Lock is a GNOME Shell extension that locks focus to a specific application
 
 ## Compatibility
 
-- GNOME Shell versions: 45, 46, 47, 48, 49, 50
-- e.g. Ubuntu 24.04+ and Fedora 39+
+- GNOME Shell versions: 45, 46, 47, 48, 49, 50, 51
+- e.g. Ubuntu 24.04+ and Fedora 39+ (including Fedora 45)
 
 ## About the Author
 

@@ -1,4 +1,4 @@
-/* Focus Lock Extension for GNOME Shell 45+
+/* Focus Lock Extension for GNOME Shell 45-51
  * Locks window focus to a specific application
  * Works on Wayland and X11
  */
